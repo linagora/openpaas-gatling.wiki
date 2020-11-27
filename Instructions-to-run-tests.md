@@ -341,9 +341,9 @@ $ sbt
 > gatling:testOnly com.linagora.openpaas.gatling.addressbook.OpenContactSimulation
 ```
 
-### OpenPaaS Mixed Scenario
+## OpenPaaS Mixed Scenario
 
-#### Scenario
+### Scenario
 
 - Execute the 3 following scenarios randomly (each has a 33% chance to be executed):
   - Scenario 1: Calendar's mixed scenario
@@ -354,7 +354,7 @@ $ sbt
 - Injection duration: 2000 seconds (10 users/sec)
 - Scenario duration is 3 hours
 
-#### Run
+### Run
 
 ```
 $ export INJECT_DURATION="2000" SCENARIO_DURATION="10800" USER_COUNT="20000"
